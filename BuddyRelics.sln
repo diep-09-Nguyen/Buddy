@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuddyRelics", "BuddyRelics.csproj", "{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{63A3EA5F-45DF-47E5-9E2D-6BBEA6375DCA}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
