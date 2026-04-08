@@ -1,5 +1,4 @@
-﻿using BaseLib.Abstracts;
-using BaseLib.Utils;
+﻿using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -13,7 +12,7 @@ using MegaCrit.Sts2.Core.Rooms;
 namespace BuddyRelics.BuddyRelicsCode.Relics;
 
 [Pool(typeof(SharedRelicPool))]
-public class Bungus() : BuddyRelic
+public class Bungus : BuddyRelic
 {
     
     public override RelicRarity Rarity =>
@@ -25,8 +24,8 @@ public class Bungus() : BuddyRelic
     {
         if (side == base.Owner.Creature.Side && base.Status == RelicStatus.Active)
         {
-            IEnumerable<Creature> enumerable = from c in base.Owner.Creature.CombatState.GetTeammatesOf(base.Owner.Creature)
-                where c != null && c.IsAlive && c.IsPlayer
+            IEnumerable<Creature> enumerable = from c in base.Owner.Creature.CombatState?.GetTeammatesOf(base.Owner.Creature)
+                where c is { IsAlive: true, IsPlayer: true }
                 select c;
             foreach (Creature item in enumerable)
             {

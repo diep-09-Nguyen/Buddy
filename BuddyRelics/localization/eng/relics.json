@@ -4,5 +4,8 @@
   "BUDDYRELICS-GIFTBAG.title": "Giftbag",
   "BUDDYRELICS-BUNGUS.description": "If you did not play any cards during your turn, heal all allies for [green]{Heal}[/green] HP.",
   "BUDDYRELICS-BUNGUS.flavor": "Oh, so you’re attacking vegetarians, now?",
-  "BUDDYRELICS-BUNGUS.title": "Bungus"
+  "BUDDYRELICS-BUNGUS.title": "Bungus",
+  "BUDDYRELICS-UKULELE.description": "After dealing damage, has a 25% chance to deal 30% of TOTAL Damage to ALL enemies.",
+  "BUDDYRELICS-UKULELE.flavor": "...and his music was electric.",
+  "BUDDYRELICS-UKULELE.title": "Ukulele"
 }

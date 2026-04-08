@@ -1,12 +1,6 @@
-using BaseLib.Abstracts;
 using BuddyRelics.BuddyRelicsCode.Relics;
-using Godot;
-using HarmonyLib;
-using MegaCrit.Sts2.Core.Assets;
 using MegaCrit.Sts2.Core.Modding;
-using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.RelicPools;
-using MegaCrit.Sts2.Core.Models.Relics;
 
 namespace BuddyRelics.BuddyRelicsCode;
 
@@ -18,15 +12,15 @@ public static class MainFile
     public static MegaCrit.Sts2.Core.Logging.Logger Logger { get; } =
         new(ModId, MegaCrit.Sts2.Core.Logging.LogType.Generic);
 
-    private static readonly List<Action> _models = new List<Action>
-    {
-        () => ModHelper.AddModelToPool<SharedRelicPool, Bungus>(),
-        () => ModHelper.AddModelToPool<SharedRelicPool, Giftbag>()
-    };
+    private static readonly List<Action> Models = [
+        ModHelper.AddModelToPool<SharedRelicPool, Bungus>,
+        ModHelper.AddModelToPool<SharedRelicPool, Giftbag>,
+        ModHelper.AddModelToPool<SharedRelicPool, Ukulele>,
+    ];
 
     private static void RegisterModels()
     {
-        foreach (Action register in _models)
+        foreach (Action register in Models)
         {
             register();
         }
@@ -34,12 +28,10 @@ public static class MainFile
     
     public static void Initialize()
     {
-        
-        Harmony harmony = new(ModId);
-        harmony.PatchAll();
+        Logger.Info("Buddy Relics installed.");
+        //Harmony harmony = new(ModId);
+        //harmony.PatchAll();
         RegisterModels();
-       // ModHelper.AddModelToPool<SharedRelicPool, Bungus>();
-       // ModHelper.AddModelToPool<SharedRelicPool, Giftbag>();
     }
     
 }
